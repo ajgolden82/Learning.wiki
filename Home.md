@@ -1,11 +1,10 @@
 Welcome to the Learning wiki!
 # This is my first Markdown wiki page!
 My name 
+
 This would be intro text describing an endpoint. 
 This is an `{endpoint}`
 This is a full endpoint `accounting/{glaccount}`
-
-To insert a link [This is a link](www.google.com)
 
 
 `i don't even have to do this manually`
